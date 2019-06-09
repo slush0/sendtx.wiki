@@ -1,0 +1,3 @@
+Welcome to the sendtx wiki!
+
+I am wondering if the same principle can be utilized to record 'BTC addrs., of certain nefarious origin/dest' to other crypto-block network? ... for example, Whale_alert noticed 'moving' of BTC allegedly stolen from Binance(?) 3 yrs ago... to 'wallet/address'...  can crypto community also monitor future 'trades' to other side chain from those addrs? ...
